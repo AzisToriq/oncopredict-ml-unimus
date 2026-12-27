@@ -1,0 +1,41 @@
+Model,Fold,F1,Recall,Precision,ROC_AUC,Accuracy
+Logistic Regression,1,0.9697,0.9412,1.0,1.0,0.9783
+Logistic Regression,2,0.9375,0.8824,1.0,0.9878,0.9565
+Logistic Regression,3,0.9143,0.9412,0.8889,0.9959,0.9348
+Logistic Regression,4,1.0,1.0,1.0,1.0,1.0
+Logistic Regression,5,1.0,1.0,1.0,1.0,1.0
+Logistic Regression,6,1.0,1.0,1.0,1.0,1.0
+Logistic Regression,7,0.9375,0.8824,1.0,0.9727,0.9556
+Logistic Regression,8,1.0,1.0,1.0,1.0,1.0
+Logistic Regression,9,0.9714,1.0,0.9444,1.0,0.9778
+Logistic Regression,10,0.9412,0.9412,0.9412,0.9958,0.9556
+Support Vector Machine (RBF),1,1.0,1.0,1.0,1.0,1.0
+Support Vector Machine (RBF),2,0.9032,0.8235,1.0,0.9858,0.9348
+Support Vector Machine (RBF),3,0.9444,1.0,0.8947,0.998,0.9565
+Support Vector Machine (RBF),4,1.0,1.0,1.0,1.0,1.0
+Support Vector Machine (RBF),5,0.9714,1.0,0.9444,0.9959,0.9783
+Support Vector Machine (RBF),6,0.9375,0.8824,1.0,1.0,0.9556
+Support Vector Machine (RBF),7,0.9032,0.8235,1.0,0.9685,0.9333
+Support Vector Machine (RBF),8,1.0,1.0,1.0,1.0,1.0
+Support Vector Machine (RBF),9,0.9714,1.0,0.9444,1.0,0.9778
+Support Vector Machine (RBF),10,0.9697,0.9412,1.0,0.9937,0.9778
+Random Forest,1,1.0,1.0,1.0,1.0,1.0
+Random Forest,2,0.9091,0.8824,0.9375,0.9777,0.9348
+Random Forest,3,1.0,1.0,1.0,1.0,1.0
+Random Forest,4,1.0,1.0,1.0,1.0,1.0
+Random Forest,5,0.8824,0.8824,0.8824,0.9919,0.913
+Random Forest,6,0.9375,0.8824,1.0,0.9958,0.9556
+Random Forest,7,0.875,0.8235,0.9333,0.9716,0.9111
+Random Forest,8,0.9714,1.0,0.9444,0.9989,0.9778
+Random Forest,9,1.0,1.0,1.0,1.0,1.0
+Random Forest,10,0.9091,0.8824,0.9375,0.9653,0.9333
+Gradient Boosting,1,0.9714,1.0,0.9444,1.0,0.9783
+Gradient Boosting,2,0.875,0.8235,0.9333,0.9858,0.913
+Gradient Boosting,3,0.9714,1.0,0.9444,1.0,0.9783
+Gradient Boosting,4,1.0,1.0,1.0,1.0,1.0
+Gradient Boosting,5,0.9412,0.9412,0.9412,0.998,0.9565
+Gradient Boosting,6,0.9375,0.8824,1.0,0.9916,0.9556
+Gradient Boosting,7,0.9091,0.8824,0.9375,0.9664,0.9333
+Gradient Boosting,8,0.9714,1.0,0.9444,1.0,0.9778
+Gradient Boosting,9,1.0,1.0,1.0,1.0,1.0
+Gradient Boosting,10,0.9697,0.9412,1.0,0.9727,0.9778

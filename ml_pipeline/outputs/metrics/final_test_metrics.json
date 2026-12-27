@@ -1,0 +1,36 @@
+{
+  "final_model_name": "Support Vector Machine (RBF)",
+  "test_set_size": 114,
+  "train_accuracy": 0.989,
+  "train_f1": 0.9851,
+  "test_accuracy": 0.9912,
+  "test_precision_malignant": 1.0,
+  "test_recall_malignant": 0.9762,
+  "test_specificity_benign": 1.0,
+  "test_f1_malignant": 0.988,
+  "test_roc_auc": 0.997,
+  "test_pr_auc": 0.9958,
+  "confusion_matrix": {
+    "TN": 72,
+    "FP": 0,
+    "FN": 1,
+    "TP": 41
+  },
+  "learning_curve_final_train_f1": 0.9848,
+  "learning_curve_final_val_f1": 0.973,
+  "interpretability_method": "Permutation Importance (15 repeats on X_train)",
+  "top_12_features": {
+    "worst texture": 0.036,
+    "radius error": 0.0135,
+    "worst concavity": 0.013,
+    "worst area": 0.0122,
+    "worst symmetry": 0.0114,
+    "mean concavity": 0.0113,
+    "mean concave points": 0.0108,
+    "texture error": 0.0107,
+    "worst radius": 0.0099,
+    "worst perimeter": 0.0082,
+    "worst smoothness": 0.0081,
+    "area error": 0.0071
+  }
+}

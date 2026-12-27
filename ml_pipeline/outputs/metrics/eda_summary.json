@@ -1,0 +1,98 @@
+{
+  "n_rows": 569,
+  "n_features": 30,
+  "missing_values_total": 0,
+  "duplicate_rows": 0,
+  "class_counts": {
+    "Benign": 357,
+    "Malignant": 212
+  },
+  "class_proportions_pct": {
+    "Benign": 62.74,
+    "Malignant": 37.26
+  },
+  "imbalance_ratio_benign_to_malignant": 1.684,
+  "top_10_target_correlations": {
+    "worst concave points": 0.7936,
+    "worst perimeter": 0.7829,
+    "mean concave points": 0.7766,
+    "worst radius": 0.7765,
+    "mean perimeter": 0.7426,
+    "worst area": 0.7338,
+    "mean radius": 0.73,
+    "mean area": 0.709,
+    "mean concavity": 0.6964,
+    "worst concavity": 0.6596
+  },
+  "high_collinearity_pairs_gt_090_count": 21,
+  "sample_high_collinearity_pairs": [
+    {
+      "feature_1": "mean radius",
+      "feature_2": "mean perimeter",
+      "abs_corr": 0.9979
+    },
+    {
+      "feature_1": "mean radius",
+      "feature_2": "mean area",
+      "abs_corr": 0.9874
+    },
+    {
+      "feature_1": "mean radius",
+      "feature_2": "worst radius",
+      "abs_corr": 0.9695
+    },
+    {
+      "feature_1": "mean radius",
+      "feature_2": "worst perimeter",
+      "abs_corr": 0.9651
+    },
+    {
+      "feature_1": "mean radius",
+      "feature_2": "worst area",
+      "abs_corr": 0.9411
+    },
+    {
+      "feature_1": "mean texture",
+      "feature_2": "worst texture",
+      "abs_corr": 0.912
+    },
+    {
+      "feature_1": "mean perimeter",
+      "feature_2": "mean area",
+      "abs_corr": 0.9865
+    },
+    {
+      "feature_1": "mean perimeter",
+      "feature_2": "worst radius",
+      "abs_corr": 0.9695
+    },
+    {
+      "feature_1": "mean perimeter",
+      "feature_2": "worst perimeter",
+      "abs_corr": 0.9704
+    },
+    {
+      "feature_1": "mean perimeter",
+      "feature_2": "worst area",
+      "abs_corr": 0.9415
+    }
+  ],
+  "top_10_outlier_features": {
+    "area error": 65,
+    "radius error": 38,
+    "perimeter error": 38,
+    "worst area": 35,
+    "smoothness error": 30,
+    "compactness error": 28,
+    "fractal dimension error": 28,
+    "symmetry error": 27,
+    "mean area": 25,
+    "worst fractal dimension": 24
+  },
+  "pca_components_for_95pct_var": 10,
+  "pca_components_for_99pct_var": 17,
+  "pc1_pc2_variance_pct": [
+    44.27,
+    18.97
+  ]
+}

@@ -1,0 +1,5 @@
+Model,Baseline_CV_F1,Tuned_CV_F1,Tuned_CV_F1_Std,Delta_F1,Tuned_Train_F1,Tuned_Gap_F1,Tuned_CV_Recall,Tuned_CV_Precision,Tuned_CV_ROCAUC,Tuned_CV_Accuracy,Jumlah_Kombinasi,Waktu_Tuning_Detik,Best_Params
+Support Vector Machine (RBF),0.9601,0.973,0.0251,0.0129,0.9848,0.0118,0.9647,0.9839,0.9956,0.9803,48,28.683,"{""C"": 10.0, ""class_weight"": ""balanced"", ""gamma"": 0.01, ""kernel"": ""rbf""}"
+Logistic Regression,0.9672,0.9706,0.0321,0.0034,0.9768,0.0062,0.9706,0.9716,0.9944,0.978,28,57.858,"{""C"": 0.25, ""class_weight"": ""balanced"", ""penalty"": ""l2"", ""solver"": ""liblinear""}"
+Gradient Boosting,0.9547,0.9579,0.0396,0.0032,1.0,0.0421,0.9529,0.9654,0.99,0.9692,8,45.149,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 120}"
+Random Forest,0.9484,0.954,0.0443,0.0056,1.0,0.046,0.9353,0.9753,0.9892,0.967,8,31.895,"{""class_weight"": ""balanced"", ""max_depth"": null, ""n_estimators"": 150}"

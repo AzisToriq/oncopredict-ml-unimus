@@ -1,0 +1,420 @@
+{
+  "eda_summary": {
+    "n_rows": 569,
+    "n_features": 30,
+    "missing_values_total": 0,
+    "duplicate_rows": 0,
+    "class_counts": {
+      "Benign": 357,
+      "Malignant": 212
+    },
+    "class_proportions_pct": {
+      "Benign": 62.74,
+      "Malignant": 37.26
+    },
+    "imbalance_ratio_benign_to_malignant": 1.684,
+    "top_10_target_correlations": {
+      "worst concave points": 0.7936,
+      "worst perimeter": 0.7829,
+      "mean concave points": 0.7766,
+      "worst radius": 0.7765,
+      "mean perimeter": 0.7426,
+      "worst area": 0.7338,
+      "mean radius": 0.73,
+      "mean area": 0.709,
+      "mean concavity": 0.6964,
+      "worst concavity": 0.6596
+    },
+    "high_collinearity_pairs_gt_090_count": 21,
+    "sample_high_collinearity_pairs": [
+      {
+        "feature_1": "mean radius",
+        "feature_2": "mean perimeter",
+        "abs_corr": 0.9979
+      },
+      {
+        "feature_1": "mean radius",
+        "feature_2": "mean area",
+        "abs_corr": 0.9874
+      },
+      {
+        "feature_1": "mean radius",
+        "feature_2": "worst radius",
+        "abs_corr": 0.9695
+      },
+      {
+        "feature_1": "mean radius",
+        "feature_2": "worst perimeter",
+        "abs_corr": 0.9651
+      },
+      {
+        "feature_1": "mean radius",
+        "feature_2": "worst area",
+        "abs_corr": 0.9411
+      },
+      {
+        "feature_1": "mean texture",
+        "feature_2": "worst texture",
+        "abs_corr": 0.912
+      },
+      {
+        "feature_1": "mean perimeter",
+        "feature_2": "mean area",
+        "abs_corr": 0.9865
+      },
+      {
+        "feature_1": "mean perimeter",
+        "feature_2": "worst radius",
+        "abs_corr": 0.9695
+      },
+      {
+        "feature_1": "mean perimeter",
+        "feature_2": "worst perimeter",
+        "abs_corr": 0.9704
+      },
+      {
+        "feature_1": "mean perimeter",
+        "feature_2": "worst area",
+        "abs_corr": 0.9415
+      }
+    ],
+    "top_10_outlier_features": {
+      "area error": 65,
+      "radius error": 38,
+      "perimeter error": 38,
+      "worst area": 35,
+      "smoothness error": 30,
+      "compactness error": 28,
+      "fractal dimension error": 28,
+      "symmetry error": 27,
+      "mean area": 25,
+      "worst fractal dimension": 24
+    },
+    "pca_components_for_95pct_var": 10,
+    "pca_components_for_99pct_var": 17,
+    "pc1_pc2_variance_pct": [
+      44.27,
+      18.97
+    ]
+  },
+  "ablation_table": [
+    {
+      "Model": "Logistic Regression",
+      "Representasi": "Full Features (30)",
+      "CV_F1_Mean": 0.9672,
+      "CV_F1_Std": 0.0309,
+      "CV_Recall_Mean": 0.9588,
+      "CV_ROCAUC_Mean": 0.9952,
+      "CV_Accuracy_Mean": 0.9758,
+      "Waktu_Detik": 1.293
+    },
+    {
+      "Model": "Logistic Regression",
+      "Representasi": "SelectKBest (k=15)",
+      "CV_F1_Mean": 0.9343,
+      "CV_F1_Std": 0.053,
+      "CV_Recall_Mean": 0.9235,
+      "CV_ROCAUC_Mean": 0.9878,
+      "CV_Accuracy_Mean": 0.9516,
+      "Waktu_Detik": 0.582
+    },
+    {
+      "Model": "Logistic Regression",
+      "Representasi": "PCA (95% Var)",
+      "CV_F1_Mean": 0.9729,
+      "CV_F1_Std": 0.0363,
+      "CV_Recall_Mean": 0.9588,
+      "CV_ROCAUC_Mean": 0.994,
+      "CV_Accuracy_Mean": 0.9803,
+      "Waktu_Detik": 1.341
+    },
+    {
+      "Model": "Support Vector Machine (RBF)",
+      "Representasi": "Full Features (30)",
+      "CV_F1_Mean": 0.9601,
+      "CV_F1_Std": 0.0351,
+      "CV_Recall_Mean": 0.9471,
+      "CV_ROCAUC_Mean": 0.9942,
+      "CV_Accuracy_Mean": 0.9714,
+      "Waktu_Detik": 0.465
+    },
+    {
+      "Model": "Support Vector Machine (RBF)",
+      "Representasi": "SelectKBest (k=15)",
+      "CV_F1_Mean": 0.917,
+      "CV_F1_Std": 0.0621,
+      "CV_Recall_Mean": 0.8941,
+      "CV_ROCAUC_Mean": 0.9886,
+      "CV_Accuracy_Mean": 0.9405,
+      "Waktu_Detik": 0.546
+    },
+    {
+      "Model": "Support Vector Machine (RBF)",
+      "Representasi": "PCA (95% Var)",
+      "CV_F1_Mean": 0.9605,
+      "CV_F1_Std": 0.0324,
+      "CV_Recall_Mean": 0.9529,
+      "CV_ROCAUC_Mean": 0.9929,
+      "CV_Accuracy_Mean": 0.9714,
+      "Waktu_Detik": 1.276
+    },
+    {
+      "Model": "Random Forest",
+      "Representasi": "Full Features (30)",
+      "CV_F1_Mean": 0.9484,
+      "CV_F1_Std": 0.0491,
+      "CV_Recall_Mean": 0.9353,
+      "CV_ROCAUC_Mean": 0.9901,
+      "CV_Accuracy_Mean": 0.9626,
+      "Waktu_Detik": 3.037
+    },
+    {
+      "Model": "Random Forest",
+      "Representasi": "SelectKBest (k=15)",
+      "CV_F1_Mean": 0.9224,
+      "CV_F1_Std": 0.0589,
+      "CV_Recall_Mean": 0.9176,
+      "CV_ROCAUC_Mean": 0.9832,
+      "CV_Accuracy_Mean": 0.9428,
+      "Waktu_Detik": 2.787
+    },
+    {
+      "Model": "Random Forest",
+      "Representasi": "PCA (95% Var)",
+      "CV_F1_Mean": 0.9369,
+      "CV_F1_Std": 0.0496,
+      "CV_Recall_Mean": 0.9294,
+      "CV_ROCAUC_Mean": 0.9873,
+      "CV_Accuracy_Mean": 0.9536,
+      "Waktu_Detik": 4.374
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Representasi": "Full Features (30)",
+      "CV_F1_Mean": 0.9547,
+      "CV_F1_Std": 0.0375,
+      "CV_Recall_Mean": 0.9471,
+      "CV_ROCAUC_Mean": 0.9914,
+      "CV_Accuracy_Mean": 0.9671,
+      "Waktu_Detik": 5.64
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Representasi": "SelectKBest (k=15)",
+      "CV_F1_Mean": 0.9153,
+      "CV_F1_Std": 0.0593,
+      "CV_Recall_Mean": 0.9,
+      "CV_ROCAUC_Mean": 0.9813,
+      "CV_Accuracy_Mean": 0.9385,
+      "Waktu_Detik": 3.619
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Representasi": "PCA (95% Var)",
+      "CV_F1_Mean": 0.9338,
+      "CV_F1_Std": 0.0396,
+      "CV_Recall_Mean": 0.9235,
+      "CV_ROCAUC_Mean": 0.9886,
+      "CV_Accuracy_Mean": 0.9517,
+      "Waktu_Detik": 4.504
+    }
+  ],
+  "baseline_cv_summary": [
+    {
+      "Model": "Logistic Regression",
+      "Train_F1_Mean": 0.9831,
+      "CV_F1_Mean": 0.9672,
+      "CV_F1_Std": 0.0309,
+      "Overfitting_Gap_F1": 0.0159,
+      "CV_Recall_Mean": 0.9588,
+      "CV_Recall_Std": 0.0459,
+      "CV_Precision_Mean": 0.9775,
+      "CV_ROCAUC_Mean": 0.9952,
+      "CV_Accuracy_Mean": 0.9758,
+      "Waktu_CV_Detik": 12.357
+    },
+    {
+      "Model": "Support Vector Machine (RBF)",
+      "Train_F1_Mean": 0.9814,
+      "CV_F1_Mean": 0.9601,
+      "CV_F1_Std": 0.0351,
+      "Overfitting_Gap_F1": 0.0213,
+      "CV_Recall_Mean": 0.9471,
+      "CV_Recall_Std": 0.0718,
+      "CV_Precision_Mean": 0.9784,
+      "CV_ROCAUC_Mean": 0.9942,
+      "CV_Accuracy_Mean": 0.9714,
+      "Waktu_CV_Detik": 0.494
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Train_F1_Mean": 1.0,
+      "CV_F1_Mean": 0.9547,
+      "CV_F1_Std": 0.0375,
+      "Overfitting_Gap_F1": 0.0453,
+      "CV_Recall_Mean": 0.9471,
+      "CV_Recall_Std": 0.0614,
+      "CV_Precision_Mean": 0.9645,
+      "CV_ROCAUC_Mean": 0.9914,
+      "CV_Accuracy_Mean": 0.9671,
+      "Waktu_CV_Detik": 3.656
+    },
+    {
+      "Model": "Random Forest",
+      "Train_F1_Mean": 1.0,
+      "CV_F1_Mean": 0.9484,
+      "CV_F1_Std": 0.0491,
+      "Overfitting_Gap_F1": 0.0516,
+      "CV_Recall_Mean": 0.9353,
+      "CV_Recall_Std": 0.0668,
+      "CV_Precision_Mean": 0.9635,
+      "CV_ROCAUC_Mean": 0.9901,
+      "CV_Accuracy_Mean": 0.9626,
+      "Waktu_CV_Detik": 2.483
+    }
+  ],
+  "tuning_summary": [
+    {
+      "Model": "Support Vector Machine (RBF)",
+      "Baseline_CV_F1": 0.9601,
+      "Tuned_CV_F1": 0.973,
+      "Tuned_CV_F1_Std": 0.0251,
+      "Delta_F1": 0.0129,
+      "Tuned_Train_F1": 0.9848,
+      "Tuned_Gap_F1": 0.0118,
+      "Tuned_CV_Recall": 0.9647,
+      "Tuned_CV_Precision": 0.9839,
+      "Tuned_CV_ROCAUC": 0.9956,
+      "Tuned_CV_Accuracy": 0.9803,
+      "Jumlah_Kombinasi": 48,
+      "Waktu_Tuning_Detik": 28.683,
+      "Best_Params": "{\"C\": 10.0, \"class_weight\": \"balanced\", \"gamma\": 0.01, \"kernel\": \"rbf\"}"
+    },
+    {
+      "Model": "Logistic Regression",
+      "Baseline_CV_F1": 0.9672,
+      "Tuned_CV_F1": 0.9706,
+      "Tuned_CV_F1_Std": 0.0321,
+      "Delta_F1": 0.0034,
+      "Tuned_Train_F1": 0.9768,
+      "Tuned_Gap_F1": 0.0062,
+      "Tuned_CV_Recall": 0.9706,
+      "Tuned_CV_Precision": 0.9716,
+      "Tuned_CV_ROCAUC": 0.9944,
+      "Tuned_CV_Accuracy": 0.978,
+      "Jumlah_Kombinasi": 28,
+      "Waktu_Tuning_Detik": 57.858,
+      "Best_Params": "{\"C\": 0.25, \"class_weight\": \"balanced\", \"penalty\": \"l2\", \"solver\": \"liblinear\"}"
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Baseline_CV_F1": 0.9547,
+      "Tuned_CV_F1": 0.9579,
+      "Tuned_CV_F1_Std": 0.0396,
+      "Delta_F1": 0.0032,
+      "Tuned_Train_F1": 1.0,
+      "Tuned_Gap_F1": 0.0421,
+      "Tuned_CV_Recall": 0.9529,
+      "Tuned_CV_Precision": 0.9654,
+      "Tuned_CV_ROCAUC": 0.99,
+      "Tuned_CV_Accuracy": 0.9692,
+      "Jumlah_Kombinasi": 8,
+      "Waktu_Tuning_Detik": 45.149,
+      "Best_Params": "{\"learning_rate\": 0.1, \"max_depth\": 2, \"n_estimators\": 120}"
+    },
+    {
+      "Model": "Random Forest",
+      "Baseline_CV_F1": 0.9484,
+      "Tuned_CV_F1": 0.954,
+      "Tuned_CV_F1_Std": 0.0443,
+      "Delta_F1": 0.0056,
+      "Tuned_Train_F1": 1.0,
+      "Tuned_Gap_F1": 0.046,
+      "Tuned_CV_Recall": 0.9353,
+      "Tuned_CV_Precision": 0.9753,
+      "Tuned_CV_ROCAUC": 0.9892,
+      "Tuned_CV_Accuracy": 0.967,
+      "Jumlah_Kombinasi": 8,
+      "Waktu_Tuning_Detik": 31.895,
+      "Best_Params": "{\"class_weight\": \"balanced\", \"max_depth\": null, \"n_estimators\": 150}"
+    }
+  ],
+  "final_test_metrics": {
+    "final_model_name": "Support Vector Machine (RBF)",
+    "test_set_size": 114,
+    "train_accuracy": 0.989,
+    "train_f1": 0.9851,
+    "test_accuracy": 0.9912,
+    "test_precision_malignant": 1.0,
+    "test_recall_malignant": 0.9762,
+    "test_specificity_benign": 1.0,
+    "test_f1_malignant": 0.988,
+    "test_roc_auc": 0.997,
+    "test_pr_auc": 0.9958,
+    "confusion_matrix": {
+      "TN": 72,
+      "FP": 0,
+      "FN": 1,
+      "TP": 41
+    },
+    "learning_curve_final_train_f1": 0.9848,
+    "learning_curve_final_val_f1": 0.973,
+    "interpretability_method": "Permutation Importance (15 repeats on X_train)",
+    "top_12_features": {
+      "worst texture": 0.036,
+      "radius error": 0.0135,
+      "worst concavity": 0.013,
+      "worst area": 0.0122,
+      "worst symmetry": 0.0114,
+      "mean concavity": 0.0113,
+      "mean concave points": 0.0108,
+      "texture error": 0.0107,
+      "worst radius": 0.0099,
+      "worst perimeter": 0.0082,
+      "worst smoothness": 0.0081,
+      "area error": 0.0071
+    }
+  },
+  "sample_inference_check": [
+    {
+      "predicted_class": 0,
+      "predicted_label": "Benign",
+      "probability_malignant": 0.0003,
+      "probability_benign": 0.9997,
+      "risk_category": "Risiko Rendah (Cenderung Jinak / Benign)",
+      "actual_label": "Benign"
+    },
+    {
+      "predicted_class": 1,
+      "predicted_label": "Malignant",
+      "probability_malignant": 1.0,
+      "probability_benign": 0.0,
+      "risk_category": "Risiko Tinggi Keganasan",
+      "actual_label": "Malignant"
+    },
+    {
+      "predicted_class": 0,
+      "predicted_label": "Benign",
+      "probability_malignant": 0.0494,
+      "probability_benign": 0.9506,
+      "risk_category": "Risiko Rendah (Cenderung Jinak / Benign)",
+      "actual_label": "Benign"
+    },
+    {
+      "predicted_class": 1,
+      "predicted_label": "Malignant",
+      "probability_malignant": 0.5426,
+      "probability_benign": 0.4574,
+      "risk_category": "Risiko Menengah / Perlu Konfirmasi Patologi Lanjut",
+      "actual_label": "Malignant"
+    },
+    {
+      "predicted_class": 0,
+      "predicted_label": "Benign",
+      "probability_malignant": 0.18,
+      "probability_benign": 0.82,
+      "risk_category": "Risiko Rendah (Cenderung Jinak / Benign)",
+      "actual_label": "Benign"
+    }
+  ]
+}

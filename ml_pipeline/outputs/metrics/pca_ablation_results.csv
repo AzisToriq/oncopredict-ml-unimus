@@ -1,0 +1,13 @@
+Model,Representasi,CV_F1_Mean,CV_F1_Std,CV_Recall_Mean,CV_ROCAUC_Mean,CV_Accuracy_Mean,Waktu_Detik
+Logistic Regression,Full Features (30),0.9672,0.0309,0.9588,0.9952,0.9758,1.217
+Logistic Regression,SelectKBest (k=15),0.9343,0.053,0.9235,0.9878,0.9516,0.272
+Logistic Regression,PCA (95% Var),0.9729,0.0363,0.9588,0.994,0.9803,1.228
+Support Vector Machine (RBF),Full Features (30),0.9601,0.0351,0.9471,0.9942,0.9714,0.291
+Support Vector Machine (RBF),SelectKBest (k=15),0.917,0.0621,0.8941,0.9886,0.9405,0.304
+Support Vector Machine (RBF),PCA (95% Var),0.9605,0.0324,0.9529,0.9929,0.9714,0.926
+Random Forest,Full Features (30),0.9484,0.0491,0.9353,0.9901,0.9626,2.578
+Random Forest,SelectKBest (k=15),0.9224,0.0589,0.9176,0.9832,0.9428,2.142
+Random Forest,PCA (95% Var),0.9369,0.0496,0.9294,0.9873,0.9536,3.622
+Gradient Boosting,Full Features (30),0.9547,0.0375,0.9471,0.9914,0.9671,4.688
+Gradient Boosting,SelectKBest (k=15),0.9153,0.0593,0.9,0.9813,0.9385,3.085
+Gradient Boosting,PCA (95% Var),0.9338,0.0396,0.9235,0.9886,0.9517,4.052
